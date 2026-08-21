@@ -27,12 +27,6 @@ I'm a self-taught Full Stack JavaScript Developer passionate about building mode
 JavaScript, Python ,ReactJS , NextJS , Tailwind CSS , Node.js , Express.js ,MongoDB , MySQL, Git...
 
 ---
-
-## 🚀 Featured Projects
-
-### 🌐 Portfolio Website
-My personal portfolio showcasing projects and skills.
-
 ---
 
 ## 📈 GitHub Activity
