@@ -1,6 +1,6 @@
 # Hi 👋, I'm Dharmendra Chauhan
 
-### Full Stack JavaScript Developer
+### Full Stack JavaScript Developer and AI Engineer
 
 I'm a self-taught Full Stack JavaScript Developer passionate about building modern web applications using the MERN stack. I enjoy solving problems, learning new technologies, and creating user-friendly applications.
 
@@ -8,7 +8,6 @@ I'm a self-taught Full Stack JavaScript Developer passionate about building mode
 
 ## 🚀 About Me
 
-- 🌱 Currently learning **Backend Development & System Design**
 - 💻 Building Full Stack MERN applications
 - 🎯 Interested in Web Development & Open Source
 - 📫 Reach me at **dmma359800@gmail.com**
@@ -30,12 +29,6 @@ JavaScript, Python ,ReactJS , NextJS , Tailwind CSS , Node.js , Express.js ,Mong
 ---
 
 ## 🚀 Featured Projects
-
-### 🎬 PlayNext
-A YouTube-inspired video streaming platform.
-
-### 🏨 Hotel Management System API
-RESTful API for hotel booking and room management.
 
 ### 🌐 Portfolio Website
 My personal portfolio showcasing projects and skills.
