@@ -1,6 +1,6 @@
 # Hi 👋, I'm Dharmendra Chauhan
 
-### Full Stack JavaScript Developer and AI Engineer
+### Full Stack Developer and AI Engineer
 
 I'm a self-taught Full Stack JavaScript Developer passionate about building modern web applications using the MERN stack. I enjoy solving problems, learning new technologies, and creating user-friendly applications.
 
