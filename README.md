@@ -2,13 +2,13 @@
 
 ### Full Stack Developer and AI Engineer
 
-I'm a self-taught Full Stack JavaScript Developer passionate about building modern web applications using the MERN stack. I enjoy solving problems, learning new technologies, and creating user-friendly applications.
+I'm a Full Stack Developer passionate about building modern web applications using the MERN stack. I enjoy solving problems, learning new technologies, and creating user-friendly applications.
 
 ---
 
 ## 🚀 About Me
 
-- 💻 Building Full Stack MERN applications
+- 💻 Building Full Stack applications
 - 🎯 Interested in Web Development & Open Source
 - 📫 Reach me at **dmma359800@gmail.com**
 
