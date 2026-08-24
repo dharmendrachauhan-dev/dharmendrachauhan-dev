@@ -36,7 +36,3 @@ JavaScript, Python ,ReactJS , NextJS , Tailwind CSS , Node.js , Express.js ,Mong
 - 🤝 Open to collaboration
 
 ---
-
-## 💡 Quote
-
-> *"First, solve the problem. Then, write the code."* – John Johnson
