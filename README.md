@@ -1,6 +1,6 @@
 # Hi 👋, I'm Dharmendra Chauhan
 
-### Full Stack Developer and AI Engineer
+### Full Stack Developer and Generative Developer
 
 I'm a Full Stack Developer passionate about building modern web applications using the MERN stack. I enjoy solving problems, learning new technologies, and creating user-friendly applications.
 
