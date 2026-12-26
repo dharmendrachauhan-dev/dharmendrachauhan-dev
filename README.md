@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="coding-bw.gif" alt="Developer coding at night" width="100%" />
+
+</div>
+
+<div align="center">
+
 # DHARMENDRA CHAUHAN
 
 **Full-Stack Developer · Generative AI Developer**
