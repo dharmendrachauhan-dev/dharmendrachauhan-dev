@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="coding-bw.gif" alt="Developer coding at night" width="100%" />
+<img src="coding-bw.gif" alt="Developer coding at night" width="100%" height="90%" />
 
 </div>
 
